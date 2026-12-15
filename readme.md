@@ -29,7 +29,8 @@ Windows picks whichever `python.exe` appears first in your `PATH` environment va
 4.  Select each 3.12 entry and click **Move Up** until both sit **above** the `\Python315\` and `\Python315\Scripts\` entries.
 5.  Click **OK** on all windows to save.
 
-
+🔴 **_Another Important diff to understand python and py command in pwsh_**
+The core difference is that `python command` runs a single interpreter directly via your PATH, whereas `py command` is the Windows Python Launcher—a wrapper utility that locates and routes commands to any installed Python version.
 
 
 💡To upgrade python version from winget, please check which are the version(s) that are available
@@ -40,7 +41,11 @@ winget list --name Python
 #### *Virtual Environments*
 This required by doing this in mind of MLDLC or MLOPS. It provides neat segregation of your environemnt installtion needs.
 >
-- First run python -m venv PutYourEnvName
+- First run `python -m venv PutYourEnvName` **_rather use_** 
+```powershell 
+py -3.12 -m venv .venv312 # Create a virtual environment using Python 3.12
+py -3.15 -m venv .venv315 # Create a virtual environment using Python 3.15
+```
 - then go inside PutYourEnvName\scripts\ and run activate.ps1
 
 #### *Select the Interpreter of your venv*

@@ -6,7 +6,7 @@
 ```powershell
 winget install --id Python.Pyton.3.15 --scope machine
 ```
-✅ Once you install through **winget** , you see that new version actually showing when you run below command in pwsh
+✅ Once you install through **winget** , you see that new version actually showing when you run below command in pwsh 
 ```powershell
 pyhton --version
 ```
